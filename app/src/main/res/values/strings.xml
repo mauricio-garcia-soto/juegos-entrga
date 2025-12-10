@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">play juegos</string>
+    <string name="action_add">add</string>
+    <string name="action_settings">settings</string>
+    <string name="action_buscar">buscar</string>
+
+</resources>
