@@ -27,4 +27,5 @@ class Preferencias:AppCompatActivity() {
         return super.onOptionsItemSelected(item)
     }
 
+
 }

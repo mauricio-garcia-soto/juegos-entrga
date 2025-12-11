@@ -19,6 +19,8 @@ class MainActivity : AppCompatActivity() {
         setSupportActionBar(toolbar)
         val jugador = findViewById(R.id.button2) as Button
         jugador.setOnClickListener{lanzarNewPlayer()}
+        val preferencias = findViewById(R.id.button3) as Button
+        preferencias.setOnClickListener{lanzarPreferencias()}
     }
     private fun lanzarNewPlayer() {
         val i = Intent(this, NewPlayer::class.java)
