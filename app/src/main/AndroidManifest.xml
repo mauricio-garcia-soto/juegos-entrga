@@ -23,8 +23,11 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".Games"/>
         <activity android:name=".NewPlayer"/>
         <activity android:name=".Preferencias"/>
+        <activity android:name=".Search"/>
+        <activity android:name=".ActivityAbout"/>
     </application>
 
 </manifest>

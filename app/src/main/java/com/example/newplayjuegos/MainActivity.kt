@@ -9,6 +9,7 @@ import android.view.Menu
 import android.content.ClipData.Item
 import android.view.MenuItem
 import android.widget.Toast
+import com.example.newplayjuegos.Games
 
 
 class MainActivity : AppCompatActivity() {
@@ -17,10 +18,16 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
         val toolbar = findViewById<androidx.appcompat.widget.Toolbar>(R.id.toolbar)
         setSupportActionBar(toolbar)
+        val juego = findViewById(R.id.button1) as Button
+        juego.setOnClickListener{lanzarGames()}
         val jugador = findViewById(R.id.button2) as Button
         jugador.setOnClickListener{lanzarNewPlayer()}
         val preferencias = findViewById(R.id.button3) as Button
         preferencias.setOnClickListener{lanzarPreferencias()}
+        val Generos = findViewById(R.id.button4) as Button
+       Generos.setOnClickListener { lanzarAbout() }
+
+
     }
     private fun lanzarNewPlayer() {
         val i = Intent(this, NewPlayer::class.java)
@@ -30,15 +37,26 @@ class MainActivity : AppCompatActivity() {
         val i = Intent(this, Preferencias::class.java)
         startActivity(i)
     }
+    private fun lanzarGames() {
+        val i = Intent(this, Games::class.java)
+        startActivity(i)
+    }
+    private fun lanzarSerach() {
+        val i = Intent(this, Search::class.java)
+        startActivity(i)
+    }
+    private fun lanzarAbout() {
+        val i = Intent(this, ActivityAbout::class.java)
+        startActivity(i)
+    }
     public override fun onCreateOptionsMenu(menu:Menu): Boolean{
         getMenuInflater().inflate(R.menu.menu_main,menu)
         return true
     }
     public override fun onOptionsItemSelected(item:MenuItem): Boolean{
-     var id = item.getItemId()
+     val id = item.getItemId()
         if (id==R.id.action_buscar){
-            Toast.makeText(this,"busqueda", Toast.LENGTH_LONG).show()
-            return true
+           lanzarSerach()
         }
         return super.onOptionsItemSelected(item)
     }

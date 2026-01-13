@@ -13,7 +13,8 @@
         <androidx.appcompat.widget.Toolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
-            android:layout_height="75dp"
+            android:paddingTop="40dp"
+            android:layout_height="95dp"
             tools:ignore="MissingConstraints"
             app:title="@string/app_name"
             app:titleTextColor="@color/white">
@@ -124,8 +125,8 @@
             app:layout_constraintStart_toStartOf="parent"
             android:layout_marginTop="20dp"/>
 
-        <EditText
-            android:id="@+id/editText4"
+        <Spinner
+            android:id="@+id/spinner"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:hint="Phone"
@@ -140,7 +141,7 @@
             android:layout_width="24dp"
             android:layout_height="24dp"
             android:src="@drawable/outline_attach_email_24"
-            app:layout_constraintTop_toBottomOf="@id/editText4"
+            app:layout_constraintTop_toBottomOf="@id/spinner"
             app:layout_constraintStart_toStartOf="parent"
             android:layout_marginTop="20dp"/>
 
